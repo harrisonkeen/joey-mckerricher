@@ -202,7 +202,7 @@
       "heading": "Vertical drama",
       "rows": [
         {
-          "title": "Super Godfather 2: My Ex Dumped the Wrong Man.",
+          "title": "Super Godfather 2: My Ex Dumped the Wrong Man",
           "role": "Djura",
           "year": "2026"
         },
@@ -333,15 +333,18 @@
         },
         {
           "title": "Slept With My Alpha",
-          "role": "Principal"
+          "role": "Principal",
+          "year": ""
         },
         {
           "title": "Boardroom Seduction",
-          "role": "Supporting"
+          "role": "Supporting",
+          "year": ""
         },
         {
           "title": "Diving Into Love My Champion",
-          "role": "Supporting"
+          "role": "Supporting",
+          "year": ""
         }
       ]
     },
@@ -370,7 +373,8 @@
         },
         {
           "title": "Psychodellics",
-          "role": "Supporting"
+          "role": "Supporting",
+          "year": ""
         }
       ]
     },
@@ -379,7 +383,8 @@
       "rows": [
         {
           "title": "Axion Film Gear",
-          "role": "Principal · dir. Alexander LeBlanc"
+          "role": "Principal · dir. Alexander LeBlanc",
+          "year": ""
         }
       ]
     }
