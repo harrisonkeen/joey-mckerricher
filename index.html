@@ -351,7 +351,7 @@
 <header class="hero" id="top">
   <div class="stage">
     <div class="hero-photo">
-      <img src="assets/photos/hero-fur-coat.jpg" alt="Joseph Mckerricher in a fur-collared coat on the Super Godfather 2 set" width="1280" height="1600" fetchpriority="high">
+      <img data-edit="hero" src="assets/photos/hero-fur-coat.jpg" alt="Joseph Mckerricher in a fur-collared coat on the Super Godfather 2 set" width="1280" height="1600" fetchpriority="high">
     </div>
     <h1 class="name display"><span class="fit"><span class="w w1">Joseph</span><span class="sp"> </span><span class="w w2">Mckerricher</span></span></h1>
     <p class="under label">Actor<b>/</b>Martial artist<b>/</b>Trainer</p>
@@ -382,7 +382,7 @@
     <div class="wrap reel-body">
       <div class="reel-frame">
         <div class="reel-video">
-          <video id="player" playsinline preload="none" disablepictureinpicture
+          <video id="player" data-edit="reel-1" playsinline preload="none" disablepictureinpicture
                  poster="assets/video/reel-poster.jpg"
                  src="assets/video/reel.mp4"></video>
           <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -390,7 +390,7 @@
           <div class="hud">
             <button class="hud-play" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5 L14 8 L3 14.5 Z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5h3.5v13H3zM9.5 1.5H13v13H9.5z" fill="currentColor"/></svg></button>
             <input class="hud-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek">
-            <span class="hud-time">0:00 / 3:10</span>
+            <span class="hud-time">0:00 / <time data-edit-dur="reel-1">3:10</time></span>
             <button class="hud-mute" type="button" aria-label="Mute or unmute"><svg class="i-sound" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 5.5h3L8.5 2v12L4 10.5H1z" fill="currentColor"/><path d="M11 5a4 4 0 0 1 0 6M13 3a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="i-muted" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 5.5h3L8.5 2v12L4 10.5H1z" fill="currentColor"/><path d="M11 5.5l4 5M15 5.5l-4 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
             <button class="hud-fs" type="button" aria-label="Full screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
           </div>
@@ -399,20 +399,20 @@
       <div class="reel-copy">
         <div class="sec-head"><h2 class="display" id="reel-title" data-ghost="Reels">Reels</h2></div>
         <div class="reel-tabs" role="group" aria-label="Choose a reel">
-          <button type="button" aria-pressed="true" data-src="assets/video/reel.mp4" data-poster="assets/video/reel-poster.jpg" data-len="190"><b>Demo reel</b><span>On camera &middot; 3:10</span></button>
-          <button type="button" aria-pressed="false" data-src="assets/video/vo-reel.mp4" data-poster="assets/video/vo-poster.jpg" data-len="82"><b>Voice-over</b><span>Trailer narration &middot; 1:22</span></button>
-          <button type="button" aria-pressed="false" data-src="assets/video/commercial-reel.mp4" data-poster="assets/video/commercial-poster.jpg" data-len="110" data-audio><b>Commercial</b><span>Audio demo &middot; 1:50</span></button>
+          <button type="button" aria-pressed="true" data-edit="reel-1" src="assets/video/reel.mp4" data-edit-poster="reel-1" poster="assets/video/reel-poster.jpg" data-dur="190"><b data-edit-text="reel-1.title">Demo reel</b><span>On camera &middot; <time data-edit-dur="reel-1">3:10</time></span></button>
+          <button type="button" aria-pressed="false" data-edit="reel-2" src="assets/video/vo-reel.mp4" data-edit-poster="reel-2" poster="assets/video/vo-poster.jpg" data-dur="82"><b data-edit-text="reel-2.title">Voice-over</b><span>Trailer narration &middot; <time data-edit-dur="reel-2">1:22</time></span></button>
+          <button type="button" aria-pressed="false" data-edit="reel-3" src="assets/video/commercial-reel.mp4" data-edit-poster="reel-3" poster="assets/video/commercial-poster.jpg" data-dur="110" data-audio><b data-edit-text="reel-3.title">Commercial</b><span>Audio demo &middot; <time data-edit-dur="reel-3">1:50</time></span></button>
         </div>
         <div class="play-row">
-          <button class="play-btn" type="button"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z" fill="currentColor"/></svg><span class="b-play">Play the reel</span><span class="b-now">Now playing</span> <small class="reel-len">3:10</small></button>
+          <button class="play-btn" type="button"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z" fill="currentColor"/></svg><span class="b-play">Play the reel</span><span class="b-now">Now playing</span> <small class="reel-len" data-edit-dur="reel-1">3:10</small></button>
           <p class="note n-reel" aria-hidden="true">mostly bad guys<svg viewBox="0 0 66 44"><path d="M62 18 C 46 28, 26 28, 6 20 M14 10 L5 20 L15 28"/></svg></p>
         </div>
         <div class="on-set">
           <div>
             <h3 class="label">Lately on set</h3>
             <div class="cards">
-              <figure class="card"><img src="assets/photos/fallen-champion.jpg" alt="Fallen Champion poster" loading="lazy" width="900" height="1200"><figcaption><b>Fallen Champion</b><span>Sam &middot; Vertical drama &middot; 2026</span></figcaption></figure>
-              <figure class="card"><img src="assets/photos/super-godfather-2.jpg" alt="Joseph in a fur-collared coat on the Super Godfather 2 set" loading="lazy" width="900" height="1200"><figcaption><b>Super Godfather 2</b><span>Djura &middot; Vertical drama &middot; 2026</span></figcaption></figure>
+              <figure class="card"><img data-edit="feat-1" src="assets/photos/fallen-champion.jpg" alt="Fallen Champion poster" loading="lazy" width="900" height="1200"><figcaption><b data-edit-text="feat-1.title">Fallen Champion</b><span data-edit-text="feat-1.role">Sam · Vertical drama · 2026</span></figcaption></figure>
+              <figure class="card"><img data-edit="feat-2" src="assets/photos/super-godfather-2.jpg" alt="Joseph in a fur-collared coat on the Super Godfather 2 set" loading="lazy" width="900" height="1200"><figcaption><b data-edit-text="feat-2.title">Super Godfather 2</b><span data-edit-text="feat-2.role">Djura · Vertical drama · 2026</span></figcaption></figure>
             </div>
           </div>
           <div class="cluster c1" aria-hidden="true">
@@ -439,18 +439,18 @@
       </div>
       <div class="gallery">
         <div class="wall" aria-hidden="true"></div>
-        <button><img src="assets/photos/hs-09.jpg" alt="Square-on headshot in an open black jacket against a blue backdrop" loading="lazy" width="1000" height="1250"></button>
-        <button><img src="assets/photos/hs-02.jpg" alt="Smiling headshot in a black blazer and cream shirt" loading="lazy" width="1000" height="1250"></button>
-        <button><img src="assets/photos/hs-04.jpg" alt="Black jacket, hand at his chin, watch on" loading="lazy" width="1000" height="1250"></button>
-        <button><img src="assets/photos/hs-03.jpg" alt="Black tank top and chain, arms crossed, grinning" loading="lazy" width="1000" height="1250"></button>
-        <button><img src="assets/photos/hs-01.jpg" alt="Headshot in a black jacket, gripping the collar, against a dark green backdrop" loading="lazy" width="1000" height="1250"></button>
-        <button><img src="assets/photos/tweed-walk.jpg" alt="Walking towards the camera in a tweed coat" loading="lazy" width="900" height="1200"></button>
-        <button><img src="assets/photos/suit-tie.jpg" alt="Headshot in a black suit and tie" loading="lazy" width="1200" height="1200"></button>
-        <button><img src="assets/photos/hs-10.jpg" alt="Arms crossed outdoors in front of autumn leaves" loading="lazy" width="1000" height="1250"></button>
-        <button><img src="assets/photos/war-officer.jpg" alt="As a mud-streaked WWII US Army major in Hitler&rsquo;s Last Stand" loading="lazy" width="864" height="1080"></button>
-        <button><img src="assets/photos/western-grin.jpg" alt="Bloodied grin under a black cowboy hat, in a western" loading="lazy" width="568" height="711"></button>
-        <button><img src="assets/photos/police.jpg" alt="In a police uniform and vest, low-key studio light" loading="lazy" width="1000" height="1250"></button>
-        <button><img src="assets/photos/war-night.jpg" alt="Behind a machine gun at night, WWII, in Hitler&rsquo;s Last Stand" loading="lazy" width="747" height="934"></button>
+        <button><img data-edit="photo-1" src="assets/photos/hs-09.jpg" alt="Square-on headshot in an open black jacket against a blue backdrop" loading="lazy" width="1000" height="1250"></button>
+        <button><img data-edit="photo-2" src="assets/photos/hs-02.jpg" alt="Smiling headshot in a black blazer and cream shirt" loading="lazy" width="1000" height="1250"></button>
+        <button><img data-edit="photo-3" src="assets/photos/hs-04.jpg" alt="Black jacket, hand at his chin, watch on" loading="lazy" width="1000" height="1250"></button>
+        <button><img data-edit="photo-4" src="assets/photos/hs-03.jpg" alt="Black tank top and chain, arms crossed, grinning" loading="lazy" width="1000" height="1250"></button>
+        <button><img data-edit="photo-5" src="assets/photos/hs-01.jpg" alt="Headshot in a black jacket, gripping the collar, against a dark green backdrop" loading="lazy" width="1000" height="1250"></button>
+        <button><img data-edit="photo-6" src="assets/photos/tweed-walk.jpg" alt="Walking towards the camera in a tweed coat" loading="lazy" width="900" height="1200"></button>
+        <button><img data-edit="photo-7" src="assets/photos/suit-tie.jpg" alt="Headshot in a black suit and tie" loading="lazy" width="1200" height="1200"></button>
+        <button><img data-edit="photo-8" src="assets/photos/hs-10.jpg" alt="Arms crossed outdoors in front of autumn leaves" loading="lazy" width="1000" height="1250"></button>
+        <button><img data-edit="photo-9" src="assets/photos/war-officer.jpg" alt="As a mud-streaked WWII US Army major in Hitler&rsquo;s Last Stand" loading="lazy" width="864" height="1080"></button>
+        <button><img data-edit="photo-10" src="assets/photos/western-grin.jpg" alt="Bloodied grin under a black cowboy hat, in a western" loading="lazy" width="568" height="711"></button>
+        <button><img data-edit="photo-11" src="assets/photos/police.jpg" alt="In a police uniform and vest, low-key studio light" loading="lazy" width="1000" height="1250"></button>
+        <button><img data-edit="photo-12" src="assets/photos/war-night.jpg" alt="Behind a machine gun at night, WWII, in Hitler&rsquo;s Last Stand" loading="lazy" width="747" height="934"></button>
       </div>
     </div>
   </section>
@@ -460,7 +460,7 @@
     <div class="bg-layer bg-paper" aria-hidden="true"></div>
     <div class="wrap">
       <div class="sec-head"><h2 class="display" id="credits-title" data-ghost="Credits">Credits</h2><p class="note n-credits" aria-hidden="true">34 on screen</p></div>
-      <div class="credits">
+      <div class="credits" data-edit-credits>
         <div class="credit-keep"><h3>Vertical drama</h3><div class="credit"><b>Super Godfather 2: My Ex Dumped the Wrong Man</b><i>Djura</i><em>2026</em></div></div>
         <div class="credit"><b>Fallen Champion</b><i>Sam</i><em>2026</em></div>
         <div class="credit"><b>Her Man Is the Son of Death</b><i>Ben</i><em>2026</em></div>
@@ -472,7 +472,7 @@
         <div class="credit"><b>After I Gave Lost Billionaire Mouth-to-Mouth</b><i>Security Guard</i><em>2025</em></div>
         <div class="credit"><b>Nanny and Billionaire: My 50-Year-Old Romance</b><i>Tyler</i><em>2025</em></div>
         <div class="credit"><b>My Three Knights</b><i>Director Farber</i><em>2025</em></div>
-        <div class="credit"><b>Pregnant for My Bully&rsquo;s Dad</b><i>Harry</i><em>2025</em></div>
+        <div class="credit"><b>Pregnant for My Bully’s Dad</b><i>Harry</i><em>2025</em></div>
         <div class="credit"><b>Meet Your 18-Year-Young Great-Grandmother</b><i>Mr. Baker</i><em>2025</em></div>
         <div class="credit"><b>Mated to My Brother-in-Law Alpha</b><i>Store Owner</i><em>2025</em></div>
         <div class="credit"><b>From One Night to Mrs. Billionaire</b><i>William</i><em>2025</em></div>
@@ -480,21 +480,21 @@
         <div class="credit"><b>Crashing Into My Magnate Ex</b><i>Paul</i><em>2025</em></div>
         <div class="credit"><b>Love Me Like You Do</b><i>Zack</i><em>2025</em></div>
         <div class="credit"><b>Kiss Me Kill Me</b><i>Anthony</i><em>2025</em></div>
-        <div class="credit"><b>Married My Twin Sister&rsquo;s Rich Fianc&eacute;</b><i>Micheal</i><em>2025</em></div>
+        <div class="credit"><b>Married My Twin Sister’s Rich Fiancé</b><i>Micheal</i><em>2025</em></div>
         <div class="credit"><b>She Is Not Your Wife: Love Actually All Around</b><i>Joseph</i><em>2024</em></div>
-        <div class="credit"><b>Mafia&rsquo;s Tender Torture</b><i>Frank</i><em>2024</em></div>
+        <div class="credit"><b>Mafia’s Tender Torture</b><i>Frank</i><em>2024</em></div>
         <div class="credit"><b>From Fast Food Girl to First Lady</b><i>Bearded Gangster</i><em>2024</em></div>
         <div class="credit"><b>Found You All Along</b><i>Mr. Thomas</i><em>2024</em></div>
-        <div class="credit"><b>The CEO&rsquo;s Forgotten Bride: Reclaiming Our Vows</b><i>Mr. Thompson</i><em>2024</em></div>
+        <div class="credit"><b>The CEO’s Forgotten Bride: Reclaiming Our Vows</b><i>Mr. Thompson</i><em>2024</em></div>
         <div class="credit"><b>Billionaire Twins: Daddy, Please Take Mommy</b><i>Richard</i><em>2024</em></div>
         <div class="credit"><b>Slept With My Alpha</b><i>Principal</i></div>
         <div class="credit"><b>Boardroom Seduction</b><i>Supporting</i></div>
         <div class="credit"><b>Diving Into Love My Champion</b><i>Supporting</i></div>
-        <div class="credit-keep"><h3>Television</h3><div class="credit"><b>Hitler&rsquo;s Last Stand</b><i>Reenactor &middot; 10 episodes</i><em>2022&ndash;23</em></div></div>
+        <div class="credit-keep"><h3>Television</h3><div class="credit"><b>Hitler’s Last Stand</b><i>Reenactor · 10 episodes</i><em>2022–23</em></div></div>
         <div class="credit-keep"><h3>Short film</h3><div class="credit"><b>Replaced</b><i>Leo</i><em>2022</em></div></div>
         <div class="credit"><b>Ace</b><i>Dealer</i><em>2021</em></div>
         <div class="credit"><b>Psychodellics</b><i>Supporting</i></div>
-        <div class="credit-keep"><h3>Commercial</h3><div class="credit"><b>Axion Film Gear</b><i>Principal &middot; dir. Alexander LeBlanc</i></div></div>
+        <div class="credit-keep"><h3>Commercial</h3><div class="credit"><b>Axion Film Gear</b><i>Principal · dir. Alexander LeBlanc</i></div></div>
       </div>
     </div>
   </section>
@@ -654,7 +654,7 @@
   const seek = reel.querySelector('.hud-seek'), clock = reel.querySelector('.hud-time');
   const mmss = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
   const tabs = [...reel.querySelectorAll('.reel-tabs button')];
-  let fallback = 190;
+  let fallback = +tabs[0].dataset.dur;
   tabs.forEach(t => t.addEventListener('click', () => {
     if (t.getAttribute('aria-pressed') === 'true') return;
     tabs.forEach(o => o.setAttribute('aria-pressed', String(o === t)));
@@ -662,9 +662,9 @@
     reel.classList.remove('played', 'playing');
     reel.classList.toggle('audio', t.hasAttribute('data-audio'));
     reel.querySelector('.n-reel').hidden = t !== tabs[0];
-    fallback = +t.dataset.len;
-    player.poster = t.dataset.poster;
-    player.src = t.dataset.src;
+    fallback = +t.dataset.dur;
+    player.poster = t.getAttribute('poster');
+    player.src = t.getAttribute('src');
     player.load();
     seek.value = 0;
     clock.textContent = `0:00 / ${mmss(fallback)}`;

@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "slots": [
+    {
+      "id": "hero",
+      "label": "Hero photo",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "reel-1",
+      "label": "Demo reel",
+      "kind": "video",
+      "orientation": "landscape",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Tab title",
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "reel-2",
+      "label": "Voice-over reel",
+      "kind": "video",
+      "orientation": "landscape",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Tab title",
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "reel-3",
+      "label": "Commercial reel (audio)",
+      "kind": "video",
+      "orientation": "landscape",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Tab title",
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "feat-1",
+      "label": "Lately on set 1",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "role",
+          "label": "Role line",
+          "max": 160
+        }
+      ]
+    },
+    {
+      "id": "feat-2",
+      "label": "Lately on set 2",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "role",
+          "label": "Role line",
+          "max": 160
+        }
+      ]
+    },
+    {
+      "id": "photo-1",
+      "label": "Gallery photo 1",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "photo-2",
+      "label": "Gallery photo 2",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "photo-3",
+      "label": "Gallery photo 3",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "photo-4",
+      "label": "Gallery photo 4",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "photo-5",
+      "label": "Gallery photo 5",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "photo-6",
+      "label": "Gallery photo 6",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "photo-7",
+      "label": "Gallery photo 7",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "photo-8",
+      "label": "Gallery photo 8",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "photo-9",
+      "label": "Gallery photo 9",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "photo-10",
+      "label": "Gallery photo 10",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "photo-11",
+      "label": "Gallery photo 11",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "photo-12",
+      "label": "Gallery photo 12",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    }
+  ],
+  "credits": {
+    "fields": [
+      {
+        "id": "title",
+        "label": "Title"
+      },
+      {
+        "id": "role",
+        "label": "Role"
+      },
+      {
+        "id": "year",
+        "label": "Year"
+      }
+    ],
+    "heading": "<h3>{heading}</h3>",
+    "row": "<div class=\"credit\"><b>{title}</b><i>{role}</i>{#year}<em>{year}</em>{/year}</div>",
+    "group": "<div class=\"credit-keep\">{heading}{first}</div>{rest}",
+    "columns": null,
+    "column": null,
+    "joiner": "\n        "
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "slots": {
+    "hero": {
+      "src": "assets/photos/hero-fur-coat.jpg",
+      "srcset": [],
+      "width": 1280,
+      "height": 1600,
+      "alt": "Joseph Mckerricher in a fur-collared coat on the Super Godfather 2 set",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "reel-1": {
+      "src": "assets/video/reel.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/reel-poster.jpg",
+        "srcset": []
+      },
+      "duration": 190,
+      "captions": {
+        "title": "Demo reel"
+      },
+      "link": null
+    },
+    "reel-2": {
+      "src": "assets/video/vo-reel.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/vo-poster.jpg",
+        "srcset": []
+      },
+      "duration": 82,
+      "captions": {
+        "title": "Voice-over"
+      },
+      "link": null
+    },
+    "reel-3": {
+      "src": "assets/video/commercial-reel.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/commercial-poster.jpg",
+        "srcset": []
+      },
+      "duration": 110,
+      "captions": {
+        "title": "Commercial"
+      },
+      "link": null
+    },
+    "feat-1": {
+      "src": "assets/photos/fallen-champion.jpg",
+      "srcset": [],
+      "width": 900,
+      "height": 1200,
+      "alt": "Fallen Champion poster",
+      "poster": null,
+      "captions": {
+        "title": "Fallen Champion",
+        "role": "Sam · Vertical drama · 2026"
+      },
+      "link": null
+    },
+    "feat-2": {
+      "src": "assets/photos/super-godfather-2.jpg",
+      "srcset": [],
+      "width": 900,
+      "height": 1200,
+      "alt": "Joseph in a fur-collared coat on the Super Godfather 2 set",
+      "poster": null,
+      "captions": {
+        "title": "Super Godfather 2",
+        "role": "Djura · Vertical drama · 2026"
+      },
+      "link": null
+    },
+    "photo-1": {
+      "src": "assets/photos/hs-09.jpg",
+      "srcset": [],
+      "width": 1000,
+      "height": 1250,
+      "alt": "Square-on headshot in an open black jacket against a blue backdrop",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-2": {
+      "src": "assets/photos/hs-02.jpg",
+      "srcset": [],
+      "width": 1000,
+      "height": 1250,
+      "alt": "Smiling headshot in a black blazer and cream shirt",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-3": {
+      "src": "assets/photos/hs-04.jpg",
+      "srcset": [],
+      "width": 1000,
+      "height": 1250,
+      "alt": "Black jacket, hand at his chin, watch on",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-4": {
+      "src": "assets/photos/hs-03.jpg",
+      "srcset": [],
+      "width": 1000,
+      "height": 1250,
+      "alt": "Black tank top and chain, arms crossed, grinning",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-5": {
+      "src": "assets/photos/hs-01.jpg",
+      "srcset": [],
+      "width": 1000,
+      "height": 1250,
+      "alt": "Headshot in a black jacket, gripping the collar, against a dark green backdrop",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-6": {
+      "src": "assets/photos/tweed-walk.jpg",
+      "srcset": [],
+      "width": 900,
+      "height": 1200,
+      "alt": "Walking towards the camera in a tweed coat",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-7": {
+      "src": "assets/photos/suit-tie.jpg",
+      "srcset": [],
+      "width": 1200,
+      "height": 1200,
+      "alt": "Headshot in a black suit and tie",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-8": {
+      "src": "assets/photos/hs-10.jpg",
+      "srcset": [],
+      "width": 1000,
+      "height": 1250,
+      "alt": "Arms crossed outdoors in front of autumn leaves",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-9": {
+      "src": "assets/photos/war-officer.jpg",
+      "srcset": [],
+      "width": 864,
+      "height": 1080,
+      "alt": "As a mud-streaked WWII US Army major in Hitler’s Last Stand",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-10": {
+      "src": "assets/photos/western-grin.jpg",
+      "srcset": [],
+      "width": 568,
+      "height": 711,
+      "alt": "Bloodied grin under a black cowboy hat, in a western",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-11": {
+      "src": "assets/photos/police.jpg",
+      "srcset": [],
+      "width": 1000,
+      "height": 1250,
+      "alt": "In a police uniform and vest, low-key studio light",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-12": {
+      "src": "assets/photos/war-night.jpg",
+      "srcset": [],
+      "width": 747,
+      "height": 934,
+      "alt": "Behind a machine gun at night, WWII, in Hitler’s Last Stand",
+      "poster": null,
+      "captions": {},
+      "link": null
+    }
+  },
+  "credits": [
+    {
+      "heading": "Vertical drama",
+      "rows": [
+        {
+          "title": "Super Godfather 2: My Ex Dumped the Wrong Man",
+          "role": "Djura",
+          "year": "2026"
+        },
+        {
+          "title": "Fallen Champion",
+          "role": "Sam",
+          "year": "2026"
+        },
+        {
+          "title": "Her Man Is the Son of Death",
+          "role": "Ben",
+          "year": "2026"
+        },
+        {
+          "title": "Your Loser Husband Is a Big Shot",
+          "role": "Ben",
+          "year": "2026"
+        },
+        {
+          "title": "Her Last Tear",
+          "role": "Ricky",
+          "year": "2026"
+        },
+        {
+          "title": "Engraved on Your Heart",
+          "role": "Duke",
+          "year": "2026"
+        },
+        {
+          "title": "Rot in Hell, Dear Ex-Husband",
+          "role": "Hyde Holiday",
+          "year": "2026"
+        },
+        {
+          "title": "Wake Up Daddy! Mommy Is Dying",
+          "role": "Right-hand man",
+          "year": "2025"
+        },
+        {
+          "title": "After I Gave Lost Billionaire Mouth-to-Mouth",
+          "role": "Security Guard",
+          "year": "2025"
+        },
+        {
+          "title": "Nanny and Billionaire: My 50-Year-Old Romance",
+          "role": "Tyler",
+          "year": "2025"
+        },
+        {
+          "title": "My Three Knights",
+          "role": "Director Farber",
+          "year": "2025"
+        },
+        {
+          "title": "Pregnant for My Bully’s Dad",
+          "role": "Harry",
+          "year": "2025"
+        },
+        {
+          "title": "Meet Your 18-Year-Young Great-Grandmother",
+          "role": "Mr. Baker",
+          "year": "2025"
+        },
+        {
+          "title": "Mated to My Brother-in-Law Alpha",
+          "role": "Store Owner",
+          "year": "2025"
+        },
+        {
+          "title": "From One Night to Mrs. Billionaire",
+          "role": "William",
+          "year": "2025"
+        },
+        {
+          "title": "Trapped Into Your Toxic Love",
+          "role": "Barton",
+          "year": "2025"
+        },
+        {
+          "title": "Crashing Into My Magnate Ex",
+          "role": "Paul",
+          "year": "2025"
+        },
+        {
+          "title": "Love Me Like You Do",
+          "role": "Zack",
+          "year": "2025"
+        },
+        {
+          "title": "Kiss Me Kill Me",
+          "role": "Anthony",
+          "year": "2025"
+        },
+        {
+          "title": "Married My Twin Sister’s Rich Fiancé",
+          "role": "Micheal",
+          "year": "2025"
+        },
+        {
+          "title": "She Is Not Your Wife: Love Actually All Around",
+          "role": "Joseph",
+          "year": "2024"
+        },
+        {
+          "title": "Mafia’s Tender Torture",
+          "role": "Frank",
+          "year": "2024"
+        },
+        {
+          "title": "From Fast Food Girl to First Lady",
+          "role": "Bearded Gangster",
+          "year": "2024"
+        },
+        {
+          "title": "Found You All Along",
+          "role": "Mr. Thomas",
+          "year": "2024"
+        },
+        {
+          "title": "The CEO’s Forgotten Bride: Reclaiming Our Vows",
+          "role": "Mr. Thompson",
+          "year": "2024"
+        },
+        {
+          "title": "Billionaire Twins: Daddy, Please Take Mommy",
+          "role": "Richard",
+          "year": "2024"
+        },
+        {
+          "title": "Slept With My Alpha",
+          "role": "Principal",
+          "year": ""
+        },
+        {
+          "title": "Boardroom Seduction",
+          "role": "Supporting",
+          "year": ""
+        },
+        {
+          "title": "Diving Into Love My Champion",
+          "role": "Supporting",
+          "year": ""
+        }
+      ]
+    },
+    {
+      "heading": "Television",
+      "rows": [
+        {
+          "title": "Hitler’s Last Stand",
+          "role": "Reenactor · 10 episodes",
+          "year": "2022–23"
+        }
+      ]
+    },
+    {
+      "heading": "Short film",
+      "rows": [
+        {
+          "title": "Replaced",
+          "role": "Leo",
+          "year": "2022"
+        },
+        {
+          "title": "Ace",
+          "role": "Dealer",
+          "year": "2021"
+        },
+        {
+          "title": "Psychodellics",
+          "role": "Supporting",
+          "year": ""
+        }
+      ]
+    },
+    {
+      "heading": "Commercial",
+      "rows": [
+        {
+          "title": "Axion Film Gear",
+          "role": "Principal · dir. Alexander LeBlanc",
+          "year": ""
+        }
+      ]
+    }
+  ]
+}
